@@ -1,12 +1,22 @@
 # Summary Statistics
 
 ## Run-level metrics
+
+Metrics for the entire run (All items in the directory).  
+
+* Mapped Reads - Reads successfully mapped to the reference genome
+* Bases with q>20, % - percentage of bases with a quality score above 20
+* Mb - ??? 
+* Median Read Length - Median sequence read length
+
 ## Amplicon-level metrics
 
-* Mapped Reads 
+Currently unsure how this is assessed. 
+
+* Mapped Reads - Reads successfully mapped to the reference genome
 * Bases with q>20, %
-* Mb
-* Median Read Length
+* Mb - ??? 
+* Median Read Length - Median sequence read length
 
 # Individual runs
 * PID - Patient ID
