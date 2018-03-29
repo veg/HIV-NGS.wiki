@@ -1,0 +1,3 @@
+* de Oliveira, Michelli Faria, et al. "Comparative analysis of cell-associated HIV DNA levels in cerebrospinal fluid and peripheral blood by droplet digital PCR." PLoS One 10.10 (2015): e0139510.
+* Fisher, Randall G., et al. "Next generation sequencing improves detection of drug resistance mutations in infants after PMTCT failure." Journal of Clinical Virology 62 (2015): 48-53.
+* Carter, Christoph C., et al. "HIV-1 neutralizing antibody response and viral genetic diversity characterized with next generation sequencing." Virology 474 (2015): 34-40.
