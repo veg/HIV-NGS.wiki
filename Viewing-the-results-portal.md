@@ -38,3 +38,4 @@
 
 # Key Terms
 * Diversity - expected substitutions per codon
+* Divergence - Used for the assessment of intrasubtype HIV-1 dual infection
