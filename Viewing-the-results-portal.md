@@ -39,4 +39,5 @@
 # Key Terms
 * Diversity - expected substitutions per codon
 * Divergence - Used for the assessment of intrasubtype HIV-1 dual infection. 
-> Divergence thresholds were set at 2% for RT and p24 and 5% for C2-V3.
+    * According to [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3011997/) 
+    > Divergence thresholds were set at 2% for RT and p24 and 5% for C2-V3. A sample was further evaluated for dual infection if the divergence of at least one of its coding regions exceeded the threshold and if the phylogenetic structure of at least one sliding window in that region indicated dual infection (i.e., two viral subpopulations separated by a branch with high bootstrap support).
