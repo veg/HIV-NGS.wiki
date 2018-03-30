@@ -6,7 +6,7 @@ Metrics for the entire run (All items in the directory).
 
 * Mapped Reads - Reads successfully mapped to the reference genome
 * Bases with q>20, % - percentage of bases with a quality score above 20
-* Mb - ??? 
+* Mb - total base coverage in the run. 
 * Median Read Length - Median sequence read length
 
 ## Amplicon-level metrics
