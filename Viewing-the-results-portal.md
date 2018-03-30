@@ -11,7 +11,7 @@ Metrics for the entire run (All items in the directory).
 
 ## Amplicon-level metrics
 
-Currently unsure how this is assessed. 
+Per directory information
 
 * Mapped Reads - Reads successfully mapped to the reference genome
 * Bases with q>20, % - percentage of bases with a quality score above 20
