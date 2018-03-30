@@ -53,7 +53,7 @@ Currently unsure how this is assessed.
 * Divergence - mean distance from a chronic infection sequence to the MRCA. Used for the assessment of intrasubtype HIV-1 dual infection. 
     * According to [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3011997/) 
     > Divergence thresholds were set at 2% for RT and p24 and 5% for C2-V3. A sample was further evaluated for dual infection if the divergence of at least one of its coding regions exceeded the threshold and if the phylogenetic structure of at least one sliding window in that region indicated dual infection (i.e., two viral subpopulations separated by a branch with high bootstrap support).
-* Cluster - 
+* Cluster - Because the median read length is >50% of the length of sequenced amplicons, we performe simple clustering of error-corrected reads, where two reads are merged in the same cluster if 
     1. They do not differ except in positions where one of the sequences had an error-induced *indel*.
     2. They match at X or more nucleotide positions, where X is the maximum of 100 or half of the median read length. 
 	
