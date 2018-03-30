@@ -15,8 +15,10 @@ Currently unsure how this is assessed.
 
 * Mapped Reads - Reads successfully mapped to the reference genome
 * Bases with q>20, % - percentage of bases with a quality score above 20
-* Mb - total bases
 * Median Read Length - Median sequence read length
+* Clusters - Number of clusters per amplicon, see Key Terms.
+* Reads/cluster - Self-explanatory
+* Coverage per aminoacid - taken from `prot-coverage.json`
 
 # Individual runs
 * PID - Patient ID
@@ -51,3 +53,8 @@ Currently unsure how this is assessed.
 * Divergence - mean distance from a chronic infection sequence to the MRCA. Used for the assessment of intrasubtype HIV-1 dual infection. 
     * According to [this paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3011997/) 
     > Divergence thresholds were set at 2% for RT and p24 and 5% for C2-V3. A sample was further evaluated for dual infection if the divergence of at least one of its coding regions exceeded the threshold and if the phylogenetic structure of at least one sliding window in that region indicated dual infection (i.e., two viral subpopulations separated by a branch with high bootstrap support).
+* Cluster - 
+    1. They do not differ except in positions where one of the sequences had an error-induced *indel*.
+    2. They match at X or more nucleotide positions, where X is the maximum of 100 or half of the median read length. 
+	
+    > Condition (ii.) allows clusters to absorb shorter reads that match the longer sequences exactly. Each cluster is represented by its consensus sequence, and by the number of reads assigned to the cluster. Note that by construction each read in the cluster matches the consensus sequence in all positions where the read has resolved bases, so the pairwise distance between any two reads in the same cluster is 0 as defined in the next step. 
